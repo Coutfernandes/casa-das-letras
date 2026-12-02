@@ -24,9 +24,9 @@ Projeto feito para o teste técnico **Elite Dev** da Verzel.
 
 ---
 
-## 1. O projeto, o link e as contas de teste
+## 1. O projeto, o link e as contas de teste estao
 
-### Contas de teste
+### Contas de teste para acesso no projeto
 
 Todas usam a senha **`SenhaSegura123!`**. São contas só de demonstração, criadas pelo comando `seed_data`.
 
