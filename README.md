@@ -24,7 +24,7 @@ Projeto feito para o teste técnico **Elite Dev** da Verzel.
 
 ---
 
-## 1. O projeto, o link e as contas de teste estao
+## 1. O projeto, o link e as contas de teste estao.
 
 ### Contas de teste para acesso no projeto
 
